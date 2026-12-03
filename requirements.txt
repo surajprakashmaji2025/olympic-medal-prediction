@@ -1,0 +1,9 @@
+# Core packages used in the notebook; exact versions should be recorded
+# from the environment that successfully runs the final notebook.
+numpy
+pandas
+matplotlib
+scikit-learn
+ipywidgets
+ipython
+jupyterlab
