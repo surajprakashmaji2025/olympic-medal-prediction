@@ -94,29 +94,35 @@ The two highest-ranked predictors are engineered features. This indicates model 
 Logistic Regression achieved the highest mean F1 among the tested configurations. It offers a useful starting point for identifying potential medal-winning entries, but the substantial false-positive rate limits its reliability as a standalone prediction system.
 
 ## 7. Repository and reproduction
+7. Repository and reproduction
 
-```text
 olympic-medal-prediction/
 ├── Olympic_Medal_Prediction.ipynb  # Full workflow
 ├── README.md                      # Project report and instructions
 ├── requirements.txt               # Python dependencies
 └── .gitignore                     # Excludes local data and caches
-```
 
 The notebook contains data exploration, cleaning, feature engineering, chronological cross-validation, final evaluation and interpretation. Interactive tables and plotting are included in the notebook; no separate model scripts are required for the documented workflow.
 
-1. Clone or download the repository.
-2. Obtain the course-provided CSV and save it as `Project3_dataset.csv` in the same folder as the notebook. The dataset is excluded by default until redistribution permission is confirmed.
-3. Create a virtual environment and install dependencies:
+Clone or download the repository.
 
-   ```bash
-   python -m venv .venv
-   # Windows PowerShell
-   .venv\Scripts\Activate.ps1
-   # macOS / Linux (use instead of the Windows command)
-   source .venv/bin/activate
-   python -m pip install -r requirements.txt
-   python -m jupyter lab
-   ```
+Extract the dataset: The course-provided dataset is included as a ZIP file named Project3_dataset.zip. Extract the ZIP file first. Locate the extracted CSV file (Project3_dataset.csv) and upload or save it in the same folder as the notebook, Olympic_Medal_Prediction.ipynb. Do not upload the ZIP file directly when the notebook asks for the CSV.
 
-4. Open `Olympic_Medal_Prediction.ipynb`, select the Python environment, and run all cells from top to bottom. If the notebook prompts for a CSV upload, choose the supplied file. Inspect plots, tables and verification checks.
+Create a virtual environment and install dependencies:
+
+python -m venv .venv
+
+Windows PowerShell:
+
+.venv\Scripts\Activate.ps1
+
+macOS / Linux:
+
+source .venv/bin/activate
+
+Install dependencies and launch Jupyter:
+
+python -m pip install -r requirements.txt
+python -m jupyter lab
+
+Open Olympic_Medal_Prediction.ipynb, select the Python environment, and run all cells from top to bottom. If the notebook prompts for a CSV upload, select the extracted Project3_dataset.csv file. Inspect plots, tables and verification checks.
