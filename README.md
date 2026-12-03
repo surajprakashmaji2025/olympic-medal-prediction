@@ -1,6 +1,4 @@
 # Olympic Athletes: Medal Prediction
-
-**Project 3 | AI Use Cases | SRH University**  
 **Team:** Suraj Maji and Gowtham Rajasekaran
 
 ## 1. Project overview
