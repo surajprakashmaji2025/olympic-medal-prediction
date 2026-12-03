@@ -1,0 +1,13 @@
+# Course dataset: include only if redistribution is permitted
+Project3_dataset*.csv
+athlete_events.csv
+# Python and Jupyter local files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# Local operating-system files
+.DS_Store
+Thumbs.db
