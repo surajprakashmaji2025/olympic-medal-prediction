@@ -120,7 +120,3 @@ The notebook contains data exploration, cleaning, feature engineering, chronolog
    ```
 
 4. Open `Olympic_Medal_Prediction.ipynb`, select the Python environment, and run all cells from top to bottom. If the notebook prompts for a CSV upload, choose the supplied file. Inspect plots, tables and verification checks.
-
-The workflow uses a fixed random seed (42). Runtime and minor numeric differences can depend on the machine and library versions. The dependency list is a starter environment rather than a verified exact lockfile; record the versions from the environment used for the final successful run if exact reproduction is required.
-
-**Sources:** Course-provided Olympic athlete-event dataset, Project 3 assignment brief, and AI Use Cases lecture material.
