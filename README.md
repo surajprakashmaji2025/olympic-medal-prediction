@@ -1,6 +1,6 @@
 # Olympic Athletes: Medal Prediction
 
-**Machine Learning Project 3 | AI Use Cases | SRH University**  
+**Project 3 | AI Use Cases | SRH University**  
 **Team:** Suraj Maji and Gowtham Rajasekaran
 
 ## 1. Project overview
@@ -9,7 +9,7 @@ Can historical Olympic data help predict whether an athlete will win a medal in 
 
 ## 2. Dataset and exploratory analysis
 
-The course-provided `Project3_dataset.csv` contains 271,116 records and 15 columns, covering the Summer and Winter Olympics from 1896 to 2016. No external datasets were used.
+The provided dataset contains 271,116 records and 15 columns, covering the Summer and Winter Olympics from 1896 to 2016. No external datasets were used.
 
 | Cleaning step | Records remaining |
 | --- | ---: |
